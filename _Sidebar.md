@@ -13,4 +13,4 @@
 ## 🗓️스프린트 기록
 
 ## 📚회의록
-- [WEEK 01](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/WEEK-01.-%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0)
+- [WEEK 01. 주간회고](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/WEEK-01.-%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0)
