@@ -20,6 +20,5 @@
 
 ### FE
 
-- Tanstack Query : 선언적 데이터 캐싱 전략 & staleTime/cacheTime 설정
-- React Server Components를 활용한 렌더링 최적화
-- E2E 테스트
+- Tanstack Query : 선언적 데이터 캐싱 전략 & staleTime/gcTime 설정
+- Zustand persist를 활용하여 사용자 경험 개선
