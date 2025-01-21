@@ -11,6 +11,7 @@
 ## 🗓️ 주간 스프린트 기록
 - [1️⃣주차 주간 계획](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
 - [2️⃣주차 주간 계획](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
+- [3️⃣주차 주간 계획](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/3%EF%B8%8F%E2%83%A3%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
 
 ## 📚 회의록
 - [회의록](https://crocus-grip-257.notion.site/16561470aa0681178266e1d2d330a3a0?pvs=4)
