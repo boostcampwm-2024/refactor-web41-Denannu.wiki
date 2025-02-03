@@ -20,6 +20,7 @@
 ### 김현지
 <b>프로젝트 문서</b>
 - [검색 쿼리 속도 개선](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-%EA%B2%80%EC%83%89-%EC%BF%BC%EB%A6%AC-%EC%86%8D%EB%8F%84-%EA%B0%9C%EC%84%A0)
+- [검색 쿼리 pagination cursor 방식 명세](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-%EA%B2%80%EC%83%89-%EC%BF%BC%EB%A6%AC-pagination-cursor-%EB%B0%A9%EC%8B%9D-%EB%AA%85%EC%84%B8)
 
 <b>트러블슈팅</b>
 - [rss old feed 데이터 불러오기에 대한 윤리적 문제](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-rss-old-feed-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9C%A4%EB%A6%AC%EC%A0%81-%EB%AC%B8%EC%A0%9C)
