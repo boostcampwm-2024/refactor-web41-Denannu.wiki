@@ -13,7 +13,7 @@
 - [더미데이터 procedure](https://www.notion.so/procedure-91d2a1ce1bcf4e10a08400524fcd0dfa)
 
 <b>트러블슈팅</b>
-- [이메일 전송 오류](https://www.notion.so/8b0582469f814192873c8c58dc4fb571)
+- [이메일 전송 오류](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A0%84%EC%86%A1-%EC%98%A4%EB%A5%98)
 - [db match against 쿼리](https://www.notion.so/db-match-against-6f5a55dbd8d74cd49fc6e2e8b6eb3eaa)
 ### 김현지
 ### 양현호
