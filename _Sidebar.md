@@ -7,6 +7,7 @@
 
 ## *️⃣ 기술로그
 ### 공통
+
 <b>프로젝트 문서</b>
 - [서버 배포](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-%EC%84%9C%EB%B2%84-%EB%B0%B0%ED%8F%AC)
 - [DB 스키마(리팩토링 시작 기준)](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-db-%EC%8A%A4%ED%82%A4%EB%A7%88(%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EC%8B%9C%EC%9E%91-%EA%B8%B0%EC%A4%80))
@@ -14,11 +15,28 @@
 
 <b>트러블슈팅</b>
 - [이메일 전송 오류](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A0%84%EC%86%A1-%EC%98%A4%EB%A5%98)
-- [db match against 쿼리](https://www.notion.so/db-match-against-6f5a55dbd8d74cd49fc6e2e8b6eb3eaa)
+- [db match against 쿼리](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-db-match-against-%EC%BF%BC%EB%A6%AC)
+
 ### 김현지
+<b>프로젝트 문서</b>
+
+<b>트러블슈팅</b>
+
 ### 양현호
+<b>프로젝트 문서</b>
+
+<b>트러블슈팅</b>
+
 ### 정지혜
+<b>프로젝트 문서</b>
+
+<b>트러블슈팅</b>
+
 ### 한영준
+<b>프로젝트 문서</b>
+
+<b>트러블슈팅</b>
+
 
 
 ## 🗓️ 주간 스프린트 기록
