@@ -26,6 +26,7 @@
 <b>트러블슈팅</b>
 - [rss old feed 데이터 불러오기에 대한 윤리적 문제](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-rss-old-feed-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9C%A4%EB%A6%AC%EC%A0%81-%EB%AC%B8%EC%A0%9C)
 - [100만 건의 데이터 검색 시 오류 발생](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-100%EB%A7%8C-%EA%B1%B4%EC%9D%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B2%80%EC%83%89-%EC%8B%9C-%EC%98%A4%EB%A5%98-%EB%B0%9C%EC%83%9D)
+- [검색 시 첫 페이지 불러오기 개선](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-%EA%B2%80%EC%83%89-%EC%8B%9C-%EC%B2%AB-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0-%EA%B0%9C%EC%84%A0)
 
 ### 양현호
 <b>프로젝트 문서</b>
