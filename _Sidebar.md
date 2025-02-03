@@ -38,7 +38,6 @@
 <b>트러블슈팅</b>
 
 
-
 ## 🗓️ 주간 스프린트 기록
 - [1️⃣주차 주간 계획](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
 - [2️⃣주차 주간 계획](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
