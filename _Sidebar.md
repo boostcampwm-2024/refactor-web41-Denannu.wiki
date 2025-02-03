@@ -8,7 +8,7 @@
 ## *️⃣ 기술로그
 ### 공통
 <b>프로젝트 문서</b>
-- [서버 배포](https://www.notion.so/184336a362cd4f34940bc67394daf1e8)
+- [서버 배포](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-%EC%84%9C%EB%B2%84-%EB%B0%B0%ED%8F%AC)
 - [DB 스키마](https://www.notion.so/db-1bcdea99734a483f91188807c0d6d149)
 - [더미데이터 procedure](https://www.notion.so/procedure-91d2a1ce1bcf4e10a08400524fcd0dfa)
 
