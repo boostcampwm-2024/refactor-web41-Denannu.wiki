@@ -6,7 +6,19 @@
 - [🌱 그라운드 룰](https://www.notion.so/16561470aa06811b81c7d0c16390bc2f)
 
 ## *️⃣ 기술로그
-- [노션 개발 위키](https://www.notion.so/16561470aa0681a2adbdc52844d79213)
+### 공통
+프로젝트 문서
+- [서버 배포](https://www.notion.so/184336a362cd4f34940bc67394daf1e8)
+- [DB 스키마](https://www.notion.so/db-1bcdea99734a483f91188807c0d6d149)
+- [더미데이터 procedure](https://www.notion.so/procedure-91d2a1ce1bcf4e10a08400524fcd0dfa)
+트러블슈팅
+- [이메일 전송 오류](https://www.notion.so/8b0582469f814192873c8c58dc4fb571)
+- [db match against 쿼리](https://www.notion.so/db-match-against-6f5a55dbd8d74cd49fc6e2e8b6eb3eaa)
+### 김현지
+### 양현호
+### 정지혜
+### 한영준
+
 
 ## 🗓️ 주간 스프린트 기록
 - [1️⃣주차 주간 계획](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
