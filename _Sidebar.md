@@ -21,6 +21,7 @@
 <b>프로젝트 문서</b>
 
 <b>트러블슈팅</b>
+- [rss old feed 데이터 불러오기에 대한 윤리적 문제](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-rss-old-feed-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9C%A4%EB%A6%AC%EC%A0%81-%EB%AC%B8%EC%A0%9C)
 
 ### 양현호
 <b>프로젝트 문서</b>
