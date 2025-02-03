@@ -7,11 +7,12 @@
 
 ## *️⃣ 기술로그
 ### 공통
-프로젝트 문서
+<b>프로젝트 문서</b>
 - [서버 배포](https://www.notion.so/184336a362cd4f34940bc67394daf1e8)
 - [DB 스키마](https://www.notion.so/db-1bcdea99734a483f91188807c0d6d149)
 - [더미데이터 procedure](https://www.notion.so/procedure-91d2a1ce1bcf4e10a08400524fcd0dfa)
-트러블슈팅
+
+<b>트러블슈팅</b>
 - [이메일 전송 오류](https://www.notion.so/8b0582469f814192873c8c58dc4fb571)
 - [db match against 쿼리](https://www.notion.so/db-match-against-6f5a55dbd8d74cd49fc6e2e8b6eb3eaa)
 ### 김현지
