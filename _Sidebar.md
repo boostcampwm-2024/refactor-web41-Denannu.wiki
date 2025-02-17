@@ -41,8 +41,15 @@
 
 ### 한영준
 <b>프로젝트 문서</b>
+- [TanStack Query로 복잡한 서버 상태 관리하기](https://crocus-grip-257.notion.site/TanStack-Query-17761470aa0680b9b6f9d79c0bca8361?pvs=4)
+- [useCallback으로 불필요한 렌더링 제거하기](https://crocus-grip-257.notion.site/useCallback-17761470aa0680548e4dfb5f76036ae4?pvs=4)
+- [Zustand persist로 상태 데이터 쟁여두기](https://crocus-grip-257.notion.site/Zustand-persist-17d61470aa0680be8aecee7fb4a642e5?pvs=4)
+- [UseQueryOptions에 관하여](https://crocus-grip-257.notion.site/UseQueryOptions-18261470aa0680c09f68c3a705932fd5?pvs=4)
+- [커서 페이지네이션으로 책갈피 펴듯 데이터 탐색하기](https://crocus-grip-257.notion.site/18361470aa06802b98bce9aeec212a31?pvs=4)
+- [Google Analytics로 사용자 행동 추적하기](https://crocus-grip-257.notion.site/Google-Analytics-19661470aa068026bf0ff7b9d7f331da?pvs=4)
 
 <b>트러블슈팅</b>
+- [쿼리 계층화 및 캐싱 전략 개선](https://crocus-grip-257.notion.site/17761470aa068087a3e5f0eb01271c6b?pvs=4)
 
 
 ## 🗓️ 주간 스프린트 기록
