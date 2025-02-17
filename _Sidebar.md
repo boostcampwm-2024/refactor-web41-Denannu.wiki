@@ -41,15 +41,15 @@
 
 ### 한영준
 <b>프로젝트 문서</b>
-- [TanStack Query로 복잡한 서버 상태 관리하기](https://crocus-grip-257.notion.site/TanStack-Query-17761470aa0680b9b6f9d79c0bca8361?pvs=4)
-- [useCallback으로 불필요한 렌더링 제거하기](https://crocus-grip-257.notion.site/useCallback-17761470aa0680548e4dfb5f76036ae4?pvs=4)
-- [Zustand persist로 상태 데이터 쟁여두기](https://crocus-grip-257.notion.site/Zustand-persist-17d61470aa0680be8aecee7fb4a642e5?pvs=4)
-- [UseQueryOptions에 관하여](https://crocus-grip-257.notion.site/UseQueryOptions-18261470aa0680c09f68c3a705932fd5?pvs=4)
-- [커서 페이지네이션으로 책갈피 펴듯 데이터 탐색하기](https://crocus-grip-257.notion.site/18361470aa06802b98bce9aeec212a31?pvs=4)
-- [Google Analytics로 사용자 행동 추적하기](https://crocus-grip-257.notion.site/Google-Analytics-19661470aa068026bf0ff7b9d7f331da?pvs=4)
+- [TanStack Query로 복잡한 서버 상태 관리하기](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-TanStack-Query%EB%A1%9C-%EB%B3%B5%EC%9E%A1%ED%95%9C-%EC%84%9C%EB%B2%84-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
+- [useCallback으로 불필요한 렌더링 제거하기](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-useCallback%EC%9C%BC%EB%A1%9C-%EB%B6%88%ED%95%84%EC%9A%94%ED%95%9C-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%A0%9C%EA%B1%B0%ED%95%98%EA%B8%B0)
+- [Zustand persist로 상태 데이터 쟁여두기](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-Zustand-persist%EB%A1%9C-%EC%83%81%ED%83%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9F%81%EC%97%AC%EB%91%90%EA%B8%B0)
+- [UseQueryOptions에 관하여](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-UseQueryOptions%EC%97%90-%EA%B4%80%ED%95%98%EC%97%AC)
+- [커서 페이지네이션으로 책갈피 펴듯 데이터 탐색하기](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-%EC%BB%A4%EC%84%9C-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%84%A4%EC%9D%B4%EC%85%98%EC%9C%BC%EB%A1%9C-%EC%B1%85%EA%B0%88%ED%94%BC-%ED%8E%B4%EB%93%AF-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%83%90%EC%83%89%ED%95%98%EA%B8%B0)
+- [Google Analytics로 사용자 행동 추적하기](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-Google-Analytics%EB%A1%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%96%89%EB%8F%99-%EC%B6%94%EC%A0%81%ED%95%98%EA%B8%B0)
 
 <b>트러블슈팅</b>
-- [쿼리 계층화 및 캐싱 전략 개선](https://crocus-grip-257.notion.site/17761470aa068087a3e5f0eb01271c6b?pvs=4)
+- [쿼리 계층화 및 캐싱 전략 개선](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-%EC%BF%BC%EB%A6%AC-%EA%B3%84%EC%B8%B5%ED%99%94-%EB%B0%8F-%EC%BA%90%EC%8B%B1-%EC%A0%84%EB%9E%B5-%EA%B0%9C%EC%84%A0)
 
 
 ## 🗓️ 주간 스프린트 기록
