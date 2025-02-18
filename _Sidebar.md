@@ -32,6 +32,7 @@
 
 ### 양현호
 <b>프로젝트 문서</b>
+- [검색 시 첫 페이지 불러오기 개선](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A1%B0%ED%9A%8C-api-%EC%BF%BC%EB%A6%AC-%EA%B0%9C%EC%84%A0)
 
 <b>트러블슈팅</b>
 
