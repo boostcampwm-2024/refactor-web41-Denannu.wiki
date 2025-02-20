@@ -38,6 +38,7 @@
 
 ### 정지혜
 <b>프로젝트 문서</b>
+- [Docker 개발 환경 최적화: 이미지 경량화와 빌드 시간 단축](https://github.com/boostcampwm-2024/refactor-web41-Denannu/wiki/%5B%EA%B0%9C%EB%B0%9C-%EC%9C%84%ED%82%A4%5D-Docker-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%B5%9C%EC%A0%81%ED%99%94:-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B2%BD%EB%9F%89%ED%99%94%EC%99%80-%EB%B9%8C%EB%93%9C-%EC%8B%9C%EA%B0%84-%EB%8B%A8%EC%B6%95)
 
 <b>트러블슈팅</b>
 
